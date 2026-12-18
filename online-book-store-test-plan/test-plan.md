@@ -5,7 +5,7 @@
 | Project | Online Book Store (e-commerce web application) |
 | Document type | High-Level Test Plan |
 | Version | 1.0 |
-| Prepared by | Syed Shahmeer Nadeem, QA Intern |
+| Prepared by | Sayed Mustafa Hussain, QA Intern |
 | Date | 14 December 2026 |
 | Based on | [Requirement Analysis (Assignment 1)](../online-book-store-requirements/README.md), FR-01 to FR-15 and NFR-01 to NFR-08 |
 | Test management tool | Testworthy |
