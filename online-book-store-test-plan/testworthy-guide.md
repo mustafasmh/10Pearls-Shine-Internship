@@ -8,43 +8,28 @@ How to load these test cases into Testworthy, run them, and export the real repo
 3. Name: `Online Book Store`. Description: `QA internship Assignment 2: test cases for the Online Book Store requirements.`
 4. Save.
 
-## 2. Create the test suites
-Inside the project, open **Test Cases** (or **Test Repository**) and add these 8 suites (sections):
+## 2. Test suites and sections
+You don't need to create suites by hand. The import creates them from the CSV by name (or reuses ones that already exist):
 
-| Suite | Name |
+| Suite | Sections |
 |---|---|
-| S01 | User Registration |
-| S02 | Login and Authentication |
-| S03 | Browse Catalog and Book Details |
-| S04 | Search Books |
-| S05 | Shopping Cart |
-| S06 | Checkout and Payment |
-| S07 | Order Confirmation, History and Profile |
-| S08 | Non-Functional (Performance, Security, Usability, Compatibility) |
-
-Use exactly these names. The import file puts each case in a suite by the **Suite** column, so if Testworthy creates suites from the CSV you can skip this step.
+| User Registration | Positive scenarios, Negative scenarios |
+| Login and Authentication | Positive scenarios, Negative scenarios |
+| Browse Catalog and Book Details | Positive scenarios, Negative scenarios |
+| Search Books | Positive scenarios, Negative scenarios |
+| Shopping Cart | Positive scenarios, Negative scenarios |
+| Checkout and Payment | Positive scenarios, Negative scenarios |
+| Order Confirmation, History and Profile | Positive scenarios |
+| Non-Functional (Performance, Security, Usability, Compatibility) | Positive scenarios |
 
 ## 3. Import the test cases
-1. In the project's test cases page, click **Import** and choose **CSV**.
-2. Upload [`testworthy/test-cases-import.csv`](testworthy/test-cases-import.csv) (UTF-8, comma separated, first row is the header, 40 cases).
-3. Map the columns when asked:
-
-| CSV column | Testworthy field |
-|---|---|
-| ID | Custom ID / Reference ID (or skip; Testworthy assigns its own) |
-| Suite | Section / Suite |
-| Title | Title |
-| Preconditions | Preconditions |
-| Steps | Steps (numbered lines, one step per line) |
-| Expected Result | Expected Result |
-| Priority | Priority (High, Medium, Low) |
-| Type | Type (Smoke; Regression; Negative; Automation Candidate) |
-| References | References / Requirements |
-
-4. If Testworthy only accepts one value for **Type**, map it to a custom text field (or Tags) instead, so cases with two types keep both.
-5. Finish the import and check that each suite shows the right number of cases: S01 4, S02 6, S03 5, S04 4, S05 6, S06 6, S07 4, S08 5.
-
-If the import fails, open the CSV in Excel or Google Sheets, check the column the error mentions, save again as CSV UTF-8, and retry. If import is not available on your plan, add the cases by hand from [test-cases.md](test-cases.md).
+1. In the project, click **Import Excel** (top right).
+2. Upload [`testworthy/test-cases-import.csv`](testworthy/test-cases-import.csv) and click **Import**. It has 40 cases.
+3. The file uses Testworthy's required columns: **Suite, Section, Title, Description, Preconditions, Steps**, plus Expected Result, Priority, Type and References.
+   - **Priority** uses Testworthy's values: critical (High priority Smoke cases), high, medium, low.
+   - **Type** uses Testworthy's values: functional, regression, security, performance, usability.
+   - Testworthy's Type field has no Smoke, Negative or Automation Candidate option, so the assignment classification is kept in two places: the **Description** of every case (`Test Type: Smoke; Automation Candidate`), and the **Section** (Positive or Negative scenarios). The test case ID is at the start of each **Title** (for example `TC-CHK-006: ...`) so it shows up in exports.
+4. Check the totals: User Registration 4, Login and Authentication 6, Browse Catalog 5, Search 4, Shopping Cart 6, Checkout 6, Orders and Profile 4, Non-Functional 5.
 
 ## 4. Create and execute the test run
 1. Go to **Test Runs** and click **Add Test Run**.
