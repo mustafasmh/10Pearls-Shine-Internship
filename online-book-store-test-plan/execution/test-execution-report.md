@@ -6,7 +6,7 @@
 | Test run | R1 - Online Book Store v1.0 Cycle 1 |
 | Build | v1.0.0-rc1 (QA) |
 | Environment | QA server, Chrome 143 on Windows 11, payment gateway sandbox |
-| Executed by | Syed Shahmeer Nadeem, QA Intern |
+| Executed by | Sayed Mustafa Hussain, QA Intern |
 | Execution date | 14 December 2026 |
 | Raw results | [test-execution-results.csv](test-execution-results.csv) |
 
