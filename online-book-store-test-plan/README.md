@@ -16,7 +16,7 @@ QA test planning, test case design, execution and reporting for the Online Book 
 | Test cases | [test-cases.md](test-cases.md) (readable), [testworthy/test-cases-import.csv](testworthy/test-cases-import.csv) (Testworthy CSV) |
 | Test execution results (CSV) | [execution/test-execution-results.csv](execution/test-execution-results.csv) |
 | Test execution report | [execution/test-execution-report.md](execution/test-execution-report.md) and [.docx](execution/test-execution-report.docx) |
-| Testworthy exports | `testworthy/exports/` (report and CSV downloaded from Testworthy) |
+| Testworthy exports | [test-cases-export.csv](testworthy/exports/test-cases-export.csv) (test cases with status, CSV) and [raw run export](testworthy/exports/test-run-R1-results-testworthy.json) (JSON from Testworthy) |
 | How it was done in Testworthy | [testworthy-guide.md](testworthy-guide.md) |
 
 ## At a glance

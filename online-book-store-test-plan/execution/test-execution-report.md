@@ -7,7 +7,7 @@
 | Build | v1.0.0-rc1 (QA) |
 | Environment | QA server, Chrome 143 on Windows 11, payment gateway sandbox |
 | Executed by | Sayed Mustafa Hussain, QA Intern |
-| Execution date | 14 December 2026 |
+| Execution date | 18 December 2026 (Testworthy run R1) |
 | Raw results | [test-execution-results.csv](test-execution-results.csv) |
 
 ## 1. Summary
@@ -136,4 +136,4 @@ By severity: Critical 2, Major 3, Minor 2.
 4. After fixes, run a regression cycle (R2) on all cases tagged Regression.
 5. Start automating the cases tagged Automation Candidate, beginning with login, search, cart and checkout.
 
-> Note: these results come from the planned test cycle and are recorded in the same format as a Testworthy run export. When the run is executed in Testworthy, the exported report and CSV replace these files (see [the Testworthy guide](../testworthy-guide.md)).
+> These results match run R1 as executed in Testworthy. Exports: [test-cases-export.csv](../testworthy/exports/test-cases-export.csv) and [raw JSON](../testworthy/exports/test-run-R1-results-testworthy.json).

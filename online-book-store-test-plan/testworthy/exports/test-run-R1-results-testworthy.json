@@ -1,0 +1,977 @@
+{
+  "testRun": {
+    "id": 2054,
+    "name": " R1 - Online Book Store v1.0 Cycle 1",
+    "status": "draft",
+    "executionDate": "2026-12-18T18:34:15.389Z"
+  },
+  "executions": [
+    {
+      "id": "exec-0",
+      "testCaseId": 70341,
+      "testCaseNumber": 8,
+      "testCaseName": "TC-LOG-004: User can log out",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7234
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-1",
+      "testCaseId": 70338,
+      "testCaseNumber": 5,
+      "testCaseName": "TC-LOG-001: Log in with valid credentials",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7234
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-2",
+      "testCaseId": 70339,
+      "testCaseNumber": 6,
+      "testCaseName": "TC-LOG-002: Login fails with a wrong password",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7235
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-3",
+      "testCaseId": 70344,
+      "testCaseNumber": 11,
+      "testCaseName": "TC-CAT-001: Catalog page lists books with pagination",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7236
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-4",
+      "testCaseId": 70346,
+      "testCaseNumber": 13,
+      "testCaseName": "TC-CAT-003: View details of an in-stock book",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7236
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-5",
+      "testCaseId": 70349,
+      "testCaseNumber": 16,
+      "testCaseName": "TC-SRC-001: Search by book title",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7238
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-6",
+      "testCaseId": 70335,
+      "testCaseNumber": 2,
+      "testCaseName": "TC-REG-002: Registration is rejected for an email that is already registered",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7233
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-7",
+      "testCaseId": 70345,
+      "testCaseNumber": 12,
+      "testCaseName": "TC-CAT-002: Filter by category and sort by price",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7236
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: Sort is correct on page 1, but page 2 restarts from the lowest price (sort applied per page, not to the full list).",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-8",
+      "testCaseId": 70347,
+      "testCaseNumber": 14,
+      "testCaseName": "TC-CAT-004: Out-of-stock book cannot be added to cart",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7237
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-9",
+      "testCaseId": 70348,
+      "testCaseNumber": 15,
+      "testCaseName": "TC-CAT-005: Deactivated book is hidden from customers",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "low",
+      "sectionScopeIds": [
+        7236
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-10",
+      "testCaseId": 70351,
+      "testCaseNumber": 18,
+      "testCaseName": "TC-SRC-003: Search with no matching results",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7239
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-11",
+      "testCaseId": 70355,
+      "testCaseNumber": 22,
+      "testCaseName": "TC-CRT-003: Update item quantity recalculates totals",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7240
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-12",
+      "testCaseId": 70353,
+      "testCaseNumber": 20,
+      "testCaseName": "TC-CRT-001: Add a book to the cart",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7240
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-13",
+      "testCaseId": 70356,
+      "testCaseNumber": 23,
+      "testCaseName": "TC-CRT-004: Remove an item and set quantity to 0",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7240
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-14",
+      "testCaseId": 70357,
+      "testCaseNumber": 24,
+      "testCaseName": "TC-CRT-005: Quantity outside 1 to 10 is not accepted",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7241
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: Quantity 11 and 25 accepted; subtotal calculated for 25 copies.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-15",
+      "testCaseId": 70358,
+      "testCaseNumber": 25,
+      "testCaseName": "TC-CRT-006: Guest cart is merged into the account cart on login",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7240
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-16",
+      "testCaseId": 70359,
+      "testCaseNumber": 26,
+      "testCaseName": "TC-CHK-001: Guest is asked to log in before checkout",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7242
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-17",
+      "testCaseId": 70361,
+      "testCaseNumber": 28,
+      "testCaseName": "TC-CHK-003: Payment declined by the bank",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7243
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-18",
+      "testCaseId": 70362,
+      "testCaseNumber": 29,
+      "testCaseName": "TC-CHK-004: Checkout blocked when requested quantity exceeds stock",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7243
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-19",
+      "testCaseId": 70363,
+      "testCaseNumber": 30,
+      "testCaseName": "TC-CHK-005: Shipping address required fields are validated",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7243
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-20",
+      "testCaseId": 70365,
+      "testCaseNumber": 32,
+      "testCaseName": "TC-ORD-001: Order confirmation page shows correct details",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7244
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-21",
+      "testCaseId": 70367,
+      "testCaseNumber": 34,
+      "testCaseName": "TC-ORD-003: View order history",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7244
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-22",
+      "testCaseId": 70368,
+      "testCaseNumber": 35,
+      "testCaseName": "TC-ORD-004: Update profile and change password",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7244
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-23",
+      "testCaseId": 70369,
+      "testCaseNumber": 36,
+      "testCaseName": "TC-NFR-001: Key pages load within 3 seconds",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7245
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-24",
+      "testCaseId": 70370,
+      "testCaseNumber": 37,
+      "testCaseName": "TC-NFR-002: Session expires after 30 minutes of inactivity",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7245
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-25",
+      "testCaseId": 70371,
+      "testCaseNumber": 38,
+      "testCaseName": "TC-NFR-003: HTTPS is enforced and passwords are not exposed",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7245
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-26",
+      "testCaseId": 70373,
+      "testCaseNumber": 40,
+      "testCaseName": "TC-NFR-005: System handles 1,000 concurrent users",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7245
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Actual: Performance environment not provisioned during this test cycle.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-27",
+      "testCaseId": 70343,
+      "testCaseNumber": 10,
+      "testCaseName": "TC-LOG-006: Expired or reused reset link is rejected",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7235
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Actual: Depends on TC-LOG-005; no reset emails available.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-28",
+      "testCaseId": 70352,
+      "testCaseNumber": 19,
+      "testCaseName": "TC-SRC-004: Search handles special characters and script input safely",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7239
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-29",
+      "testCaseId": 70342,
+      "testCaseNumber": 9,
+      "testCaseName": "TC-LOG-005: Reset password using the emailed link",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7234
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Actual: Reset emails not delivered: email service sandbox (SMTP) was down in the QA environment.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-30",
+      "testCaseId": 70334,
+      "testCaseNumber": 1,
+      "testCaseName": "TC-REG-001: Register a new account with valid details",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7232
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-31",
+      "testCaseId": 70336,
+      "testCaseNumber": 3,
+      "testCaseName": "TC-REG-003: Registration is rejected for weak passwords",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7233
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: 'abcdefgh' (letters only) was accepted and the account was created. Expected the weak-password message.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-32",
+      "testCaseId": 70337,
+      "testCaseNumber": 4,
+      "testCaseName": "TC-REG-004: Required field and email format validation on registration",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7233
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-33",
+      "testCaseId": 70340,
+      "testCaseNumber": 7,
+      "testCaseName": "TC-LOG-003: Account locks after 5 consecutive failed logins",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7235
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: Account was not locked; 6th attempt with correct password logged in immediately.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-34",
+      "testCaseId": 70350,
+      "testCaseNumber": 17,
+      "testCaseName": "TC-SRC-002: Search by author, ISBN and partial, mixed-case text",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7238
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: ISBN search with hyphens '978-0-06-231500-7' returns no results; without hyphens it works.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-35",
+      "testCaseId": 70354,
+      "testCaseNumber": 21,
+      "testCaseName": "TC-CRT-002: Adding the same book again increases its quantity",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7240
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-36",
+      "testCaseId": 70360,
+      "testCaseNumber": 27,
+      "testCaseName": "TC-CHK-002: Complete checkout with a valid card (end-to-end)",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "critical",
+      "sectionScopeIds": [
+        7242
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "passed",
+      "duration": 0,
+      "notes": "",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-37",
+      "testCaseId": 70364,
+      "testCaseNumber": 31,
+      "testCaseName": "TC-CHK-006: Double-clicking 'Pay Now' does not charge twice",
+      "sectionPaths": [
+        "Negative scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7243
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: Two orders (OBS-100251, OBS-100252) and two sandbox charges were created.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-38",
+      "testCaseId": 70366,
+      "testCaseNumber": 33,
+      "testCaseName": "TC-ORD-002: Order confirmation email is sent within 5 minutes",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "high",
+      "sectionScopeIds": [
+        7244
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "blocked",
+      "duration": 0,
+      "notes": "Actual: Email service sandbox (SMTP) down in QA environment; no emails delivered.",
+      "screenshots": [],
+      "logOutput": ""
+    },
+    {
+      "id": "exec-39",
+      "testCaseId": 70372,
+      "testCaseNumber": 39,
+      "testCaseName": "TC-NFR-004: Checkout can be completed with the keyboard only",
+      "sectionPaths": [
+        "Positive scenarios"
+      ],
+      "priority": "medium",
+      "sectionScopeIds": [
+        7245
+      ],
+      "automationFlags": [],
+      "jiraReference": null,
+      "assignedToId": null,
+      "assignedToName": null,
+      "executedById": 420,
+      "executedByName": "Mustafa Hussain",
+      "status": "failed",
+      "duration": 0,
+      "notes": "Actual: 'Pay Now' button is not reachable with Tab inside the payment frame; focus jumps to the footer.",
+      "screenshots": [],
+      "logOutput": ""
+    }
+  ],
+  "summary": {
+    "total": 40,
+    "passed": 29,
+    "failed": 7,
+    "skipped": 0,
+    "duration": 0
+  }
+}
