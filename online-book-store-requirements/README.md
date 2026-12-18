@@ -5,7 +5,7 @@
 | Project | Online Book Store (e-commerce web application) |
 | Document type | Requirement Analysis (Manual QA) |
 | Version | 1.0 |
-| Prepared by | Syed Shahmeer Nadeem, QA Intern |
+| Prepared by | Sayed Mustafa Hussain, QA Intern |
 | Date | 14 December 2026 |
 | Status | Submitted for review |
 

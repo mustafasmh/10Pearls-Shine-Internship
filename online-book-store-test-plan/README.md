@@ -4,7 +4,7 @@ QA test planning, test case design, execution and reporting for the Online Book 
 
 | Field | Value |
 |---|---|
-| Prepared by | Syed Shahmeer Nadeem, QA Intern |
+| Prepared by | Sayed Mustafa Hussain, QA Intern |
 | Date | 14 December 2026 |
 | Test management tool | Testworthy |
 
